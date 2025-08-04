@@ -1,0 +1,2 @@
+#Ignorar diretório de dependências do NODE.js
+node_modules/
